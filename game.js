@@ -934,7 +934,7 @@ function home() {
   show(
     '',
     '',
-    `<section class="brief"><p class="name">Haggle to Handshake</p><h1>Make the deal. Then read their notes.</h1>
+    `<section class="brief"><p class="name">Negotiation Simulator</p><h1>Make the deal. Then read their notes.</h1>
     <p>At each table, somebody needs something and won’t say what. You have 40 minutes to find out, agree and sign.</p>
     <p>They write things down while you talk. When the meeting ends, you turn the table around and read it all.</p></section>
     <ul class="group tables">${ROUNDS.map(r => {

@@ -1,4 +1,4 @@
-# Haggle to Handshake
+# Negotiation Simulator
 
 Five short negotiations, seen from above the table. You ask questions, make offers and sign. Then you turn the table around and read what the other person wrote down while you talked.
 
