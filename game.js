@@ -943,7 +943,8 @@ function home() {
 
       return `<li><button data-room="${r.id}"><i style="background:${L.top};border-color:${L.edge}"></i><span><b>${r.job}</b><small>${r.place}, with ${r.nick}</small></span><em>${b ? `<strong>${b.pct}%</strong>of the best deal` : 'Not played'}</em></button></li>`;
     }).join('')}</ul>
-    <p class="fine">${done.length === 5 ? `You’ve sat at all five tables. Your average is ${avg}% of the best deal. ` : 'Start with the jars. The later tables are harder. '}All people and companies here are invented.</p>`,
+    <p class="fine">${done.length === 5 ? `You’ve sat at all five tables. Your average is ${avg}% of the best deal. ` : 'Start with the jars. The later tables are harder. '}All people and companies here are invented.</p>
+    <p class="fine">Created by Ashir Mansuri. MIT License.</p>`,
   );
 }
 
